@@ -1,0 +1,12 @@
+# intermediate files
+work/
+__pycache__/
+.DS_Store
+# raw data are downloaded by the user (see data/README.md)
+data/madrid/*.csv
+data/madrid/*.xlsx
+data/new_york/*
+data/utd/*
+# keep the notes in the data folders
+!data/new_york/README.md
+!data/utd/README.md
