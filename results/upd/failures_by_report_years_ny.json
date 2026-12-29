@@ -1,0 +1,27 @@
+{
+ "description": "Trees at risk at the start of 2025 (DBH 1-80): n, trees with a verified failure in 2025 and share, by years with a report in 2022-2024",
+ "by_years_with_report": {
+  "0": {
+   "n": 812934,
+   "with_failure": 5745,
+   "p": 0.007066994368546524
+  },
+  "1": {
+   "n": 70176,
+   "with_failure": 1930,
+   "p": 0.027502279981760146
+  },
+  "2": {
+   "n": 9929,
+   "with_failure": 547,
+   "p": 0.05509114714472756
+  },
+  "3": {
+   "n": 1007,
+   "with_failure": 77,
+   "p": 0.07646474677259185
+  }
+ },
+ "total_with_failure_2025": 8299,
+ "n_trees": 894046
+}
