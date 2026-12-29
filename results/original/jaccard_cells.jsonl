@@ -1,0 +1,4 @@
+{"city": "Madrid", "cell_m": 50, "chronic": 2304, "chronic_100": 2134, "jaccard_with_100": 0.873}
+{"city": "Madrid", "cell_m": 200, "chronic": 2290, "chronic_100": 2134, "jaccard_with_100": 0.868}
+{"city": "New York", "cell_m": 50, "chronic": 58, "chronic_100": 54, "jaccard_with_100": 0.647}
+{"city": "New York", "cell_m": 200, "chronic": 54, "chronic_100": 54, "jaccard_with_100": 0.612}

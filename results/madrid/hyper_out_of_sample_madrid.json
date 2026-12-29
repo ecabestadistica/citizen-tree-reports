@@ -1,0 +1,17 @@
+{
+ "original": {
+  "ll2026": -126133.7,
+  "chronic": 2134,
+  "jaccard_with_original": 1.0
+ },
+ "extended grid": {
+  "ll2026": -126231.3,
+  "chronic": 2134,
+  "jaccard_with_original": 1.0
+ },
+ "continuous": {
+  "ll2026": -126199.2,
+  "chronic": 1959,
+  "jaccard_with_original": 0.918
+ }
+}

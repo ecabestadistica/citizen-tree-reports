@@ -1,0 +1,13 @@
+{
+ "description": "Active trees (TPStructure Full, DBH 1-80, with coordinates) with at least one verified failure (Limb Down, Tree Down, Hanging Limb, order not cancelled) whose inspection has no ServiceRequestGlobalID, by year the order was created",
+ "n_trees": 896808,
+ "trees_with_failure_without_report_by_year": {
+  "2020": 2500,
+  "2021": 769,
+  "2022": 715,
+  "2023": 650,
+  "2024": 855,
+  "2025": 717
+ },
+ "share_failures_with_report": 0.853
+}

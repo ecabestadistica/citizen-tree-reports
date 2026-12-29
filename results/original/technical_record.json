@@ -1,0 +1,220 @@
+{
+ "coverage_vitality": 0.9797795002647922,
+ "coverage_condition": 0.9790257450291272,
+ "descriptive": [
+  {
+   "n_rep": 0,
+   "trees": 647189,
+   "low_vit": 0.023226001769149626,
+   "not_healthy": 0.05173270802989969,
+   "deteriorated": 0.020483842207666175
+  },
+  {
+   "n_rep": 1,
+   "trees": 16151,
+   "low_vit": 0.02451883376738868,
+   "not_healthy": 0.0661283143638329,
+   "deteriorated": 0.023590004450944235
+  },
+  {
+   "n_rep": 2,
+   "trees": 1228,
+   "low_vit": 0.02028740490278952,
+   "not_healthy": 0.0676818950930626,
+   "deteriorated": 0.02284263959390863
+  },
+  {
+   "n_rep": 3,
+   "trees": 104,
+   "low_vit": 0.0,
+   "not_healthy": 0.1262135922330097,
+   "deteriorated": 0.038834951456310676
+  }
+ ],
+ "OR_years": {
+  "low_vit": {
+   "1": [
+    0.99,
+    0.9,
+    1.1
+   ],
+   "2": [
+    0.79,
+    0.54,
+    1.15
+   ],
+   "3": [
+    0.0,
+    0.0,
+    Infinity
+   ]
+  },
+  "deteriorated": {
+   "1": [
+    0.98,
+    0.88,
+    1.08
+   ],
+   "2": [
+    0.92,
+    0.65,
+    1.31
+   ],
+   "3": [
+    1.42,
+    0.58,
+    3.48
+   ]
+  },
+  "not_healthy": {
+   "1": [
+    1.0,
+    0.94,
+    1.06
+   ],
+   "2": [
+    0.86,
+    0.69,
+    1.06
+   ],
+   "3": [
+    1.22,
+    0.7,
+    2.15
+   ]
+  }
+ },
+ "OR_components": {
+  "low_vit": {
+   "z_tree": [
+    0.98,
+    0.96,
+    1.0
+   ],
+   "z_prop": [
+    0.92,
+    0.9,
+    0.93
+   ],
+   "z_trans": [
+    0.99,
+    0.97,
+    1.01
+   ]
+  },
+  "deteriorated": {
+   "z_tree": [
+    0.99,
+    0.98,
+    1.01
+   ],
+   "z_prop": [
+    0.93,
+    0.91,
+    0.95
+   ],
+   "z_trans": [
+    0.98,
+    0.96,
+    1.0
+   ]
+  },
+  "not_healthy": {
+   "z_tree": [
+    0.99,
+    0.98,
+    1.0
+   ],
+   "z_prop": [
+    0.98,
+    0.97,
+    0.99
+   ],
+   "z_trans": [
+    1.0,
+    0.99,
+    1.01
+   ]
+  }
+ },
+ "n_chronic_2023_2025": 1221,
+ "chronic": {
+  "observed": {
+   "low_vit": 1.19,
+   "deteriorated": 2.21,
+   "not_healthy": 6.71
+  },
+  "expected_comparable": {
+   "low_vit": 2.05,
+   "deteriorated": 2.05,
+   "not_healthy": 6.41
+  }
+ },
+ "chronic_unrounded": {
+  "observed_pct": {
+   "low_vit": 1.1874469889737065,
+   "deteriorated": 2.2071307300509337,
+   "not_healthy": 6.706281833616298
+  },
+  "expected_comparable_pct": {
+   "low_vit": 2.045261957363546,
+   "deteriorated": 2.0496402666688125,
+   "not_healthy": 6.411404946159712
+  },
+  "n_with_record": {
+   "low_vit": 1179,
+   "deteriorated": 1178,
+   "not_healthy": 1178
+  }
+ },
+ "by_report_year": {
+  "2023": {
+   "low_vit": 0.88,
+   "low_vit_CI90": [
+    0.7,
+    1.11
+   ],
+   "low_vit_n_with_report": 3452,
+   "low_vit_n_total": 637655,
+   "deteriorated": 0.96,
+   "deteriorated_CI90": [
+    0.77,
+    1.21
+   ],
+   "deteriorated_n_with_report": 3447,
+   "deteriorated_n_total": 637166
+  },
+  "2024": {
+   "low_vit": 0.95,
+   "low_vit_CI90": [
+    0.78,
+    1.15
+   ],
+   "low_vit_n_with_report": 4230,
+   "low_vit_n_total": 638433,
+   "deteriorated": 1.01,
+   "deteriorated_CI90": [
+    0.84,
+    1.2
+   ],
+   "deteriorated_n_with_report": 4224,
+   "deteriorated_n_total": 637943
+  },
+  "2025": {
+   "low_vit": 1.07,
+   "low_vit_CI90": [
+    0.93,
+    1.22
+   ],
+   "low_vit_n_with_report": 8061,
+   "low_vit_n_total": 642264,
+   "deteriorated": 0.97,
+   "deteriorated_CI90": [
+    0.84,
+    1.13
+   ],
+   "deteriorated_n_with_report": 8056,
+   "deteriorated_n_total": 641775
+  }
+ }
+}

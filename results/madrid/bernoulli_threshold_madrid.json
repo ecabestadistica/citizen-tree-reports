@@ -1,0 +1,45 @@
+{
+ "exact_0.8": 2417,
+ "poisson": {
+  "0.8": {
+   "n": 2134,
+   "jaccard_with_exact": 0.883,
+   "exact_inside": 2134
+  },
+  "0.75": {
+   "n": 2436,
+   "jaccard_with_exact": 0.98,
+   "exact_inside": 2402
+  },
+  "0.7": {
+   "n": 2549,
+   "jaccard_with_exact": 0.947,
+   "exact_inside": 2416
+  },
+  "0.65": {
+   "n": 2604,
+   "jaccard_with_exact": 0.928,
+   "exact_inside": 2417
+  },
+  "0.6": {
+   "n": 6045,
+   "jaccard_with_exact": 0.4,
+   "exact_inside": 2417
+  },
+  "0.55": {
+   "n": 14660,
+   "jaccard_with_exact": 0.165,
+   "exact_inside": 2417
+  },
+  "0.5": {
+   "n": 20250,
+   "jaccard_with_exact": 0.119,
+   "exact_inside": 2417
+  }
+ },
+ "poisson_same_size": {
+  "K": 2417,
+  "jaccard_with_exact": 0.978,
+  "equivalent_threshold": 0.755
+ }
+}

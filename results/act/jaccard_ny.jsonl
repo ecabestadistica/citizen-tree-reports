@@ -1,0 +1,2 @@
+{"city": "New York", "cell_m": 50, "chronic": 48, "chronic_100": 50, "jaccard_with_100": 0.75}
+{"city": "New York", "cell_m": 200, "chronic": 43, "chronic_100": 50, "jaccard_with_100": 0.632}

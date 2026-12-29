@@ -1,0 +1,45 @@
+{
+ "reports_311_tree_condition_by_year": {
+  "2020": 99805,
+  "2021": 52698,
+  "2022": 51844,
+  "2023": 60810,
+  "2024": 63870,
+  "2025": 59652
+ },
+ "resolutions_2025": {
+  "inspected": [
+   48685,
+   81.6
+  ],
+  "administrative": [
+   5375,
+   9.0
+  ],
+  "pending_or_empty": [
+   5591,
+   9.4
+  ],
+  "other": [
+   1,
+   0.0
+  ]
+ },
+ "reports_linked_to_tree_by_year": {
+  "2020": 52245,
+  "2021": 32501,
+  "2022": 31517,
+  "2023": 40838,
+  "2024": 41193,
+  "2025": 38992
+ },
+ "tree_condition_report_inspection_2025": {
+  "Fair": 0.405,
+  "Good": 0.292,
+  "Poor": 0.132,
+  "Dead": 0.13,
+  "Critical": 0.023,
+  "Excellent": 0.01,
+  "Unknown": 0.008
+ }
+}

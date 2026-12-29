@@ -1,0 +1,118 @@
+{
+ "hyper": [
+  8,
+  8,
+  1.0,
+  0.6,
+  -385483.4261016726
+ ],
+ "ablation": {
+  "without tree frailty": -2046,
+  "without transient zone component": -45,
+  "without persistent zone propensity": -260
+ },
+ "ll_group": -389235.369742699,
+ "results": {
+  "base": {
+   "AUC": 0.826,
+   "top1": 0.06700000166893005,
+   "top5": 0.2630000114440918,
+   "logloss": 0.0344
+  },
+  "count": {
+   "AUC": 0.835,
+   "top1": 0.10000000149011612,
+   "top5": 0.328000009059906,
+   "logloss": 0.0339
+  },
+  "lags": {
+   "AUC": 0.838,
+   "top1": 0.10700000077486038,
+   "top5": 0.3310000002384186,
+   "logloss": 0.0338
+  },
+  "model": {
+   "AUC": 0.841,
+   "top1": 0.10599999874830246,
+   "top5": 0.335999995470047,
+   "logloss": 0.0336
+  },
+  "OR_per_sd": {
+   "tree_frailty": 1.13,
+   "zone_propensity": 1.24,
+   "zone_transient": 1.02
+  },
+  "boosting_raw": {
+   "AUC": 0.839,
+   "top1": 0.10899999737739563,
+   "top5": 0.3310000002384186,
+   "logloss": 0.0338
+  },
+  "boosting_raw+model": {
+   "AUC": 0.838,
+   "top1": 0.10300000011920929,
+   "top5": 0.32600000500679016,
+   "logloss": 0.034
+  },
+  "OR_all 2025 failures": {
+   "tree_frailty": [
+    1.16,
+    1.15,
+    1.18
+   ],
+   "zone_propensity": [
+    1.24,
+    1.19,
+    1.29
+   ],
+   "zone_transient": [
+    1.08,
+    1.05,
+    1.12
+   ]
+  },
+  "OR_2025 failures detected without a report": {
+   "tree_frailty": [
+    1.08,
+    1.03,
+    1.13
+   ],
+   "zone_propensity": [
+    0.78,
+    0.71,
+    0.86
+   ],
+   "zone_transient": [
+    1.2,
+    1.09,
+    1.33
+   ]
+  },
+  "without_report_base": {
+   "AUC": 0.824,
+   "top1": 0.065,
+   "top5": 0.253
+  },
+  "without_report_count": {
+   "AUC": 0.825,
+   "top1": 0.086,
+   "top5": 0.285
+  },
+  "without_report_model": {
+   "AUC": 0.82,
+   "top1": 0.079,
+   "top5": 0.274
+  },
+  "without_report_model_without_propensity": {
+   "AUC": 0.825,
+   "top1": 0.08,
+   "top5": 0.287
+  },
+  "all_model_without_propensity": {
+   "AUC": 0.84,
+   "top1": 0.10499999672174454,
+   "top5": 0.33399999141693115,
+   "logloss": 0.0337
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "grid_check": {
+  "mean": 2.4484446248251857e-08,
+  "p3": 0.002535521030993193
+ },
+ "chronic_0.8": {
+  "poisson": 50,
+  "exact": 150,
+  "both": 50,
+  "jaccard": 0.333
+ },
+ "chronic_0.9": {
+  "poisson": 3,
+  "exact": 28,
+  "both": 3,
+  "jaccard": 0.107
+ },
+ "years_with_report_chronic": {
+  "poisson": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   25,
+   25
+  ],
+  "exact": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   106,
+   44
+  ]
+ },
+ "spearman_mean_with_report": 0.9943,
+ "spearman_p3_with_report": 0.9892
+}

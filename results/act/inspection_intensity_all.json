@@ -1,0 +1,205 @@
+{
+ "inspections_without_report": {
+  "2024": 148606,
+  "2025": 120413
+ },
+ "cells_with_pruning_2025": 5803,
+ "trees_in_cells_with_pruning": 0.124,
+ "mean_intensity_2025": 0.135,
+ "corr_intensity_components": {
+  "tree_frailty": 0.002,
+  "zone_propensity": 0.057,
+  "zone_transient": 0.057
+ },
+ "OR": {
+  "all": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.12,
+    1.07,
+    1.17
+   ],
+   "zone_propensity": [
+    0.86,
+    0.79,
+    0.94
+   ],
+   "zone_transient": [
+    1.12,
+    1.02,
+    1.22
+   ]
+  },
+  "adjusted_intensity_2025": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.12,
+    1.07,
+    1.17
+   ],
+   "zone_propensity": [
+    0.86,
+    0.79,
+    0.94
+   ],
+   "zone_transient": [
+    1.11,
+    1.02,
+    1.22
+   ],
+   "OR_extra": [
+    2.11
+   ]
+  },
+  "adjusted_intensity_2024": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.12,
+    1.07,
+    1.17
+   ],
+   "zone_propensity": [
+    0.87,
+    0.79,
+    0.95
+   ],
+   "zone_transient": [
+    1.12,
+    1.02,
+    1.23
+   ],
+   "OR_extra": [
+    0.844
+   ]
+  },
+  "adjusted_intensity_2025_and_pruning": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.12,
+    1.07,
+    1.17
+   ],
+   "zone_propensity": [
+    0.86,
+    0.79,
+    0.94
+   ],
+   "zone_transient": [
+    1.11,
+    1.02,
+    1.22
+   ],
+   "OR_extra": [
+    2.113,
+    0.996
+   ]
+  },
+  "no_inspections_in_cell": {
+   "trees": 453453,
+   "failures": 314,
+   "tree_frailty": [
+    1.18,
+    1.1,
+    1.26
+   ],
+   "zone_propensity": [
+    1.04,
+    0.87,
+    1.24
+   ],
+   "zone_transient": [
+    1.05,
+    0.89,
+    1.24
+   ]
+  },
+  "low_intensity": {
+   "trees": 217068,
+   "failures": 314,
+   "tree_frailty": [
+    1.08,
+    1.0,
+    1.16
+   ],
+   "zone_propensity": [
+    0.83,
+    0.74,
+    0.94
+   ],
+   "zone_transient": [
+    1.1,
+    0.96,
+    1.27
+   ]
+  },
+  "high_intensity": {
+   "trees": 201662,
+   "failures": 264,
+   "tree_frailty": [
+    1.09,
+    1.01,
+    1.18
+   ],
+   "zone_propensity": [
+    0.97,
+    0.82,
+    1.15
+   ],
+   "zone_transient": [
+    1.02,
+    0.87,
+    1.21
+   ]
+  },
+  "only_cells_with_pruning": {
+   "trees": 108345,
+   "failures": 106,
+   "tree_frailty": [
+    1.04,
+    0.91,
+    1.19
+   ],
+   "zone_propensity": [
+    0.65,
+    0.5,
+    0.84
+   ],
+   "zone_transient": [
+    1.47,
+    1.14,
+    1.9
+   ]
+  },
+  "only_cells_without_pruning": {
+   "trees": 763838,
+   "failures": 786,
+   "tree_frailty": [
+    1.13,
+    1.08,
+    1.18
+   ],
+   "zone_propensity": [
+    0.9,
+    0.82,
+    0.99
+   ],
+   "zone_transient": [
+    1.07,
+    0.97,
+    1.18
+   ]
+  }
+ },
+ "intensity_groups_2025": {
+  "median_positive": 0.125,
+  "share": [
+   0.52,
+   0.249,
+   0.231
+  ]
+ }
+}

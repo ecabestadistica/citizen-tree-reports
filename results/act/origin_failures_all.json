@@ -1,0 +1,159 @@
+{
+ "n": {
+  "2024": 1241,
+  "2025": 1057
+ },
+ "inspection_type": {
+  "2024": {
+   "Level 1": 179,
+   "Level 2": 1060,
+   "Level 3": 2
+  },
+  "2025": {
+   "Level 1": 159,
+   "Level 2": 898,
+   "Level 3": 0
+  }
+ },
+ "origin": {
+  "2024": {
+   "near a report visit": 1111,
+   "unrelated inspection": 128,
+   "block pruning": 2
+  },
+  "2025": {
+   "near a report visit": 929,
+   "unrelated inspection": 124,
+   "block pruning": 4
+  }
+ },
+ "near_report_by_window": {
+  "12m_100m": {
+   "2024": 1111,
+   "2025": 929
+  },
+  "6m_50m": {
+   "2024": 726,
+   "2025": 582
+  },
+  "12m_200m": {
+   "2024": 1213,
+   "2025": 1026
+  },
+  "1m_100m": {
+   "2024": 649,
+   "2025": 532
+  }
+ },
+ "near_report_same_tree": 1023,
+ "OR": {
+  "all": {
+   "failures": 892,
+   "tree_frailty": [
+    1.12,
+    1.07,
+    1.17
+   ],
+   "zone_propensity": [
+    0.86,
+    0.79,
+    0.94
+   ],
+   "zone_transient": [
+    1.12,
+    1.02,
+    1.22
+   ]
+  },
+  "excl_near_12m_100m": {
+   "failures": 89,
+   "tree_frailty": [
+    0.99,
+    0.84,
+    1.17
+   ],
+   "zone_propensity": [
+    0.96,
+    0.74,
+    1.23
+   ],
+   "zone_transient": [
+    0.62,
+    0.45,
+    0.85
+   ]
+  },
+  "excl_near_6m_50m": {
+   "failures": 379,
+   "tree_frailty": [
+    1.01,
+    0.94,
+    1.09
+   ],
+   "zone_propensity": [
+    0.78,
+    0.69,
+    0.89
+   ],
+   "zone_transient": [
+    1.01,
+    0.88,
+    1.17
+   ]
+  },
+  "excl_near_12m_200m": {
+   "failures": 13,
+   "tree_frailty": [
+    1.1,
+    0.69,
+    1.75
+   ],
+   "zone_propensity": [
+    0.75,
+    0.42,
+    1.35
+   ],
+   "zone_transient": [
+    0.54,
+    0.22,
+    1.31
+   ]
+  },
+  "excl_near_1m_100m": {
+   "failures": 420,
+   "tree_frailty": [
+    1.09,
+    1.02,
+    1.16
+   ],
+   "zone_propensity": [
+    0.87,
+    0.77,
+    0.99
+   ],
+   "zone_transient": [
+    0.99,
+    0.87,
+    1.14
+   ]
+  },
+  "excl_near_or_pruning": {
+   "failures": 85,
+   "tree_frailty": [
+    0.93,
+    0.77,
+    1.11
+   ],
+   "zone_propensity": [
+    0.97,
+    0.74,
+    1.25
+   ],
+   "zone_transient": [
+    0.62,
+    0.45,
+    0.86
+   ]
+  }
+ }
+}

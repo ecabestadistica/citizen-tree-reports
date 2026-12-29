@@ -1,0 +1,56 @@
+{
+ "hyper": [
+  2,
+  8,
+  0.2,
+  0.0
+ ],
+ "grid_check": {
+  "mean": 1.57451628515215e-05,
+  "p3": 0.0013980980151810929
+ },
+ "chronic_0.8": {
+  "poisson": 2134,
+  "exact": 2417,
+  "both": 2134,
+  "jaccard": 0.883
+ },
+ "chronic_0.9": {
+  "poisson": 343,
+  "exact": 379,
+  "both": 343,
+  "jaccard": 0.905
+ },
+ "spearman_mean_with_report": 0.9955,
+ "spearman_p3_with_report": 0.9976,
+ "years_with_report_chronic": {
+  "poisson": [
+   0,
+   0,
+   1796,
+   312,
+   26
+  ],
+  "exact": [
+   0,
+   0,
+   2074,
+   317,
+   26
+  ]
+ },
+ "capture_2026": {
+  "poisson": [
+   0.078,
+   0.227
+  ],
+  "exact": [
+   0.077,
+   0.227
+  ]
+ },
+ "ll_2026": {
+  "poisson": -126133.7,
+  "exact": -126191.4
+ }
+}

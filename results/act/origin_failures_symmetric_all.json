@@ -1,0 +1,281 @@
+{
+ "report_visits_2025": 43446,
+ "trees_near": {
+  "50": 0.42,
+  "100": 0.775,
+  "200": 0.954
+ },
+ "failures_near": {
+  "50": 0.719,
+  "100": 0.91,
+  "200": 0.981
+ },
+ "OR": {
+  "all": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.12,
+    1.07,
+    1.17
+   ],
+   "zone_propensity": [
+    0.86,
+    0.79,
+    0.94
+   ],
+   "zone_transient": [
+    1.12,
+    1.02,
+    1.22
+   ]
+  },
+  "only_no_visit_50m": {
+   "trees": 506282,
+   "failures": 251,
+   "tree_frailty": [
+    1.13,
+    1.03,
+    1.24
+   ],
+   "zone_propensity": [
+    0.82,
+    0.7,
+    0.96
+   ],
+   "zone_transient": [
+    1.09,
+    0.9,
+    1.31
+   ]
+  },
+  "adjusted_visits_50m": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.04,
+    1.0,
+    1.09
+   ],
+   "zone_propensity": [
+    0.79,
+    0.73,
+    0.86
+   ],
+   "zone_transient": [
+    1.07,
+    0.97,
+    1.17
+   ]
+  },
+  "only_no_visit_100m": {
+   "trees": 196135,
+   "failures": 80,
+   "tree_frailty": [
+    1.08,
+    0.89,
+    1.31
+   ],
+   "zone_propensity": [
+    0.79,
+    0.59,
+    1.07
+   ],
+   "zone_transient": [
+    1.21,
+    0.83,
+    1.76
+   ]
+  },
+  "adjusted_visits_100m": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.04,
+    0.99,
+    1.08
+   ],
+   "zone_propensity": [
+    0.78,
+    0.71,
+    0.85
+   ],
+   "zone_transient": [
+    1.07,
+    0.98,
+    1.17
+   ]
+  },
+  "only_no_visit_200m": {
+   "trees": 40256,
+   "failures": 17,
+   "tree_frailty": [
+    1.9,
+    1.32,
+    2.73
+   ],
+   "zone_propensity": [
+    1.58,
+    0.67,
+    3.71
+   ],
+   "zone_transient": [
+    0.33,
+    0.08,
+    1.28
+   ]
+  },
+  "adjusted_visits_200m": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.04,
+    0.99,
+    1.08
+   ],
+   "zone_propensity": [
+    0.78,
+    0.72,
+    0.86
+   ],
+   "zone_transient": [
+    1.09,
+    0.99,
+    1.19
+   ]
+  },
+  "no_visit_to_own_tree": {
+   "trees": 836709,
+   "failures": 661,
+   "tree_frailty": [
+    1.07,
+    1.01,
+    1.13
+   ],
+   "zone_propensity": [
+    0.83,
+    0.75,
+    0.92
+   ],
+   "zone_transient": [
+    1.12,
+    1.01,
+    1.25
+   ]
+  },
+  "adjusted_neighbors_50m": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.11,
+    1.07,
+    1.16
+   ],
+   "zone_propensity": [
+    0.83,
+    0.77,
+    0.91
+   ],
+   "zone_transient": [
+    1.08,
+    0.99,
+    1.18
+   ]
+  },
+  "only_no_neighbor_visit_50m": {
+   "trees": 520510,
+   "failures": 345,
+   "tree_frailty": [
+    1.16,
+    1.08,
+    1.25
+   ],
+   "zone_propensity": [
+    0.89,
+    0.77,
+    1.03
+   ],
+   "zone_transient": [
+    1.05,
+    0.89,
+    1.23
+   ]
+  },
+  "adjusted_neighbors_100m": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.11,
+    1.06,
+    1.16
+   ],
+   "zone_propensity": [
+    0.82,
+    0.75,
+    0.89
+   ],
+   "zone_transient": [
+    1.08,
+    0.99,
+    1.18
+   ]
+  },
+  "only_no_neighbor_visit_100m": {
+   "trees": 199284,
+   "failures": 101,
+   "tree_frailty": [
+    1.21,
+    1.05,
+    1.39
+   ],
+   "zone_propensity": [
+    0.86,
+    0.65,
+    1.13
+   ],
+   "zone_transient": [
+    1.21,
+    0.87,
+    1.68
+   ]
+  },
+  "adjusted_neighbors_200m": {
+   "trees": 872183,
+   "failures": 892,
+   "tree_frailty": [
+    1.11,
+    1.06,
+    1.16
+   ],
+   "zone_propensity": [
+    0.82,
+    0.75,
+    0.9
+   ],
+   "zone_transient": [
+    1.1,
+    1.0,
+    1.2
+   ]
+  },
+  "only_no_neighbor_visit_200m": {
+   "trees": 40492,
+   "failures": 18,
+   "tree_frailty": [
+    1.9,
+    1.36,
+    2.67
+   ],
+   "zone_propensity": [
+    1.18,
+    0.54,
+    2.58
+   ],
+   "zone_transient": [
+    0.55,
+    0.16,
+    1.87
+   ]
+  }
+ }
+}

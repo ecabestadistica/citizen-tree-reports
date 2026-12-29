@@ -1,0 +1,595 @@
+{
+ "base (6 years, 0.02 reports/tree/year, sigma 1.3)": [
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.05,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.5,
+    0.6
+   ],
+   "corr_frailty_all": 0.194,
+   "corr_frailty_with_report": 0.35,
+   "corr_zone_propensity": 0.616,
+   "corr_zone_transient": 0.273,
+   "corr_cross_frailty_vs_propensity": -0.231,
+   "chronic_flagged": 1439,
+   "precision_chronic": 0.933,
+   "precision_random": 0.068,
+   "OR_all_detected": {
+    "frailty": [
+     1.61,
+     1.58,
+     1.63
+    ],
+    "propensity": [
+     0.96,
+     0.92,
+     1.0
+    ],
+    "transient": [
+     1.11,
+     1.07,
+     1.15
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.46,
+     1.41,
+     1.52
+    ],
+    "propensity": [
+     0.55,
+     0.49,
+     0.61
+    ],
+    "transient": [
+     1.15,
+     1.03,
+     1.27
+    ]
+   }
+  },
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.05,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.5,
+    0.6
+   ],
+   "corr_frailty_all": 0.192,
+   "corr_frailty_with_report": 0.355,
+   "corr_zone_propensity": 0.613,
+   "corr_zone_transient": 0.261,
+   "corr_cross_frailty_vs_propensity": -0.227,
+   "chronic_flagged": 1506,
+   "precision_chronic": 0.938,
+   "precision_random": 0.067,
+   "OR_all_detected": {
+    "frailty": [
+     1.57,
+     1.55,
+     1.6
+    ],
+    "propensity": [
+     0.98,
+     0.94,
+     1.02
+    ],
+    "transient": [
+     1.08,
+     1.04,
+     1.12
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.47,
+     1.41,
+     1.53
+    ],
+    "propensity": [
+     0.62,
+     0.56,
+     0.69
+    ],
+    "transient": [
+     1.0,
+     0.9,
+     1.12
+    ]
+   }
+  },
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.05,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.5,
+    0.6
+   ],
+   "corr_frailty_all": 0.191,
+   "corr_frailty_with_report": 0.35,
+   "corr_zone_propensity": 0.621,
+   "corr_zone_transient": 0.259,
+   "corr_cross_frailty_vs_propensity": -0.23,
+   "chronic_flagged": 1468,
+   "precision_chronic": 0.939,
+   "precision_random": 0.068,
+   "OR_all_detected": {
+    "frailty": [
+     1.57,
+     1.55,
+     1.59
+    ],
+    "propensity": [
+     0.96,
+     0.92,
+     1.0
+    ],
+    "transient": [
+     1.12,
+     1.08,
+     1.17
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.42,
+     1.36,
+     1.48
+    ],
+    "propensity": [
+     0.61,
+     0.54,
+     0.68
+    ],
+    "transient": [
+     1.06,
+     0.95,
+     1.19
+    ]
+   }
+  }
+ ],
+ "only 4 years (as Madrid)": [
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.34,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.2,
+    0.6
+   ],
+   "corr_frailty_all": 0.145,
+   "corr_frailty_with_report": 0.286,
+   "corr_zone_propensity": 0.567,
+   "corr_zone_transient": 0.254,
+   "corr_cross_frailty_vs_propensity": -0.216,
+   "chronic_flagged": 3789,
+   "precision_chronic": 0.75,
+   "precision_random": 0.068,
+   "OR_all_detected": {
+    "frailty": [
+     1.48,
+     1.46,
+     1.5
+    ],
+    "propensity": [
+     0.98,
+     0.92,
+     1.03
+    ],
+    "transient": [
+     1.13,
+     1.07,
+     1.19
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.43,
+     1.37,
+     1.49
+    ],
+    "propensity": [
+     0.68,
+     0.58,
+     0.78
+    ],
+    "transient": [
+     0.96,
+     0.82,
+     1.11
+    ]
+   }
+  },
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.34,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.2,
+    0.6
+   ],
+   "corr_frailty_all": 0.143,
+   "corr_frailty_with_report": 0.296,
+   "corr_zone_propensity": 0.57,
+   "corr_zone_transient": 0.25,
+   "corr_cross_frailty_vs_propensity": -0.214,
+   "chronic_flagged": 3864,
+   "precision_chronic": 0.748,
+   "precision_random": 0.067,
+   "OR_all_detected": {
+    "frailty": [
+     1.49,
+     1.47,
+     1.51
+    ],
+    "propensity": [
+     0.95,
+     0.9,
+     1.0
+    ],
+    "transient": [
+     1.13,
+     1.07,
+     1.19
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.41,
+     1.36,
+     1.47
+    ],
+    "propensity": [
+     0.6,
+     0.52,
+     0.7
+    ],
+    "transient": [
+     1.02,
+     0.88,
+     1.18
+    ]
+   }
+  }
+ ],
+ "lower frailty (sigma 0.8)": [
+  {
+   "sigma_theta_true": 0.8,
+   "sigma_theta_estimated": 0.83,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    1.0,
+    0.6
+   ],
+   "corr_frailty_all": 0.152,
+   "corr_frailty_with_report": 0.206,
+   "corr_zone_propensity": 0.657,
+   "corr_zone_transient": 0.28,
+   "corr_cross_frailty_vs_propensity": -0.214,
+   "chronic_flagged": 15,
+   "precision_chronic": 0.933,
+   "precision_random": 0.038,
+   "OR_all_detected": {
+    "frailty": [
+     1.23,
+     1.21,
+     1.26
+    ],
+    "propensity": [
+     0.99,
+     0.95,
+     1.03
+    ],
+    "transient": [
+     1.12,
+     1.08,
+     1.17
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.16,
+     1.09,
+     1.22
+    ],
+    "propensity": [
+     0.54,
+     0.49,
+     0.6
+    ],
+    "transient": [
+     1.14,
+     1.02,
+     1.27
+    ]
+   }
+  },
+  {
+   "sigma_theta_true": 0.8,
+   "sigma_theta_estimated": 0.83,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    1.0,
+    0.6
+   ],
+   "corr_frailty_all": 0.152,
+   "corr_frailty_with_report": 0.211,
+   "corr_zone_propensity": 0.653,
+   "corr_zone_transient": 0.265,
+   "corr_cross_frailty_vs_propensity": -0.207,
+   "chronic_flagged": 17,
+   "precision_chronic": 0.882,
+   "precision_random": 0.038,
+   "OR_all_detected": {
+    "frailty": [
+     1.22,
+     1.19,
+     1.24
+    ],
+    "propensity": [
+     1.02,
+     0.98,
+     1.06
+    ],
+    "transient": [
+     1.09,
+     1.05,
+     1.13
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.08,
+     1.01,
+     1.14
+    ],
+    "propensity": [
+     0.62,
+     0.55,
+     0.69
+    ],
+    "transient": [
+     1.02,
+     0.91,
+     1.14
+    ]
+   }
+  }
+ ],
+ "fewer reports (0.01)": [
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.34,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.2,
+    0.6
+   ],
+   "corr_frailty_all": 0.113,
+   "corr_frailty_with_report": 0.257,
+   "corr_zone_propensity": 0.538,
+   "corr_zone_transient": 0.205,
+   "corr_cross_frailty_vs_propensity": -0.201,
+   "chronic_flagged": 3213,
+   "precision_chronic": 0.73,
+   "precision_random": 0.068,
+   "OR_all_detected": {
+    "frailty": [
+     1.43,
+     1.41,
+     1.45
+    ],
+    "propensity": [
+     0.98,
+     0.93,
+     1.02
+    ],
+    "transient": [
+     1.09,
+     1.04,
+     1.13
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.29,
+     1.23,
+     1.34
+    ],
+    "propensity": [
+     0.67,
+     0.6,
+     0.76
+    ],
+    "transient": [
+     1.0,
+     0.89,
+     1.13
+    ]
+   }
+  },
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.34,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.2,
+    0.6
+   ],
+   "corr_frailty_all": 0.114,
+   "corr_frailty_with_report": 0.264,
+   "corr_zone_propensity": 0.532,
+   "corr_zone_transient": 0.207,
+   "corr_cross_frailty_vs_propensity": -0.206,
+   "chronic_flagged": 3271,
+   "precision_chronic": 0.748,
+   "precision_random": 0.067,
+   "OR_all_detected": {
+    "frailty": [
+     1.42,
+     1.4,
+     1.44
+    ],
+    "propensity": [
+     0.98,
+     0.94,
+     1.02
+    ],
+    "transient": [
+     1.07,
+     1.03,
+     1.12
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.28,
+     1.23,
+     1.34
+    ],
+    "propensity": [
+     0.68,
+     0.6,
+     0.76
+    ],
+    "transient": [
+     0.95,
+     0.84,
+     1.07
+    ]
+   }
+  }
+ ],
+ "NULL: zone propensity is also risk": [
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.05,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.5,
+    0.6
+   ],
+   "corr_frailty_all": 0.194,
+   "corr_frailty_with_report": 0.35,
+   "corr_zone_propensity": 0.616,
+   "corr_zone_transient": 0.273,
+   "corr_cross_frailty_vs_propensity": -0.231,
+   "chronic_flagged": 1439,
+   "precision_chronic": 0.933,
+   "precision_random": 0.068,
+   "OR_all_detected": {
+    "frailty": [
+     1.66,
+     1.63,
+     1.68
+    ],
+    "propensity": [
+     1.41,
+     1.35,
+     1.46
+    ],
+    "transient": [
+     1.11,
+     1.07,
+     1.15
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.52,
+     1.45,
+     1.59
+    ],
+    "propensity": [
+     0.69,
+     0.6,
+     0.78
+    ],
+    "transient": [
+     1.19,
+     1.04,
+     1.35
+    ]
+   }
+  },
+  {
+   "sigma_theta_true": 1.3,
+   "sigma_theta_estimated": 1.05,
+   "omega": 0.6,
+   "hyper": [
+    8,
+    8,
+    0.5,
+    0.6
+   ],
+   "corr_frailty_all": 0.192,
+   "corr_frailty_with_report": 0.355,
+   "corr_zone_propensity": 0.613,
+   "corr_zone_transient": 0.261,
+   "corr_cross_frailty_vs_propensity": -0.227,
+   "chronic_flagged": 1506,
+   "precision_chronic": 0.938,
+   "precision_random": 0.067,
+   "OR_all_detected": {
+    "frailty": [
+     1.62,
+     1.6,
+     1.65
+    ],
+    "propensity": [
+     1.4,
+     1.35,
+     1.45
+    ],
+    "transient": [
+     1.12,
+     1.08,
+     1.16
+    ]
+   },
+   "OR_detected_without_report": {
+    "frailty": [
+     1.49,
+     1.42,
+     1.57
+    ],
+    "propensity": [
+     0.75,
+     0.65,
+     0.86
+    ],
+    "transient": [
+     1.05,
+     0.92,
+     1.2
+    ]
+   }
+  }
+ ]
+}

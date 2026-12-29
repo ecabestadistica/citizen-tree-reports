@@ -1,0 +1,180 @@
+{
+ "hyper": [
+  2,
+  8,
+  0.2,
+  0.0
+ ],
+ "ll": {
+  "group": -128731.22913510351,
+  "model": -125659.89810636995,
+  "ablation": {
+   "without tree frailty": -1330,
+   "without zone transient": -130,
+   "without zone propensity": -609
+  }
+ },
+ "capture": {
+  "group": [
+   0.02,
+   0.104
+  ],
+  "group + exposure": [
+   0.027,
+   0.13
+  ],
+  "number of years with a report (+group)": [
+   0.085,
+   0.225
+  ],
+  "full model": [
+   0.083,
+   0.247
+  ],
+  "model without zone propensity": [
+   0.084,
+   0.221
+  ],
+  "tree frailty only": [
+   0.07,
+   0.199
+  ]
+ },
+ "spearman_rho_exposure": 0.481,
+ "spearman_phi_exposure": 0.275,
+ "chronic_total": 2536,
+ "chronic_by_district": [
+  {
+   "district": "ARGANZUELA",
+   "trees": 23919,
+   "chronic": 174,
+   "per_1000": 7.27
+  },
+  {
+   "district": "BARAJAS",
+   "trees": 17727,
+   "chronic": 44,
+   "per_1000": 2.48
+  },
+  {
+   "district": "CARABANCHEL",
+   "trees": 42352,
+   "chronic": 94,
+   "per_1000": 2.22
+  },
+  {
+   "district": "CENTRO",
+   "trees": 12217,
+   "chronic": 94,
+   "per_1000": 7.69
+  },
+  {
+   "district": "CHAMARTIN",
+   "trees": 26092,
+   "chronic": 135,
+   "per_1000": 5.17
+  },
+  {
+   "district": "CHAMBERI",
+   "trees": 13660,
+   "chronic": 80,
+   "per_1000": 5.86
+  },
+  {
+   "district": "CIUDAD LINEAL",
+   "trees": 36973,
+   "chronic": 195,
+   "per_1000": 5.27
+  },
+  {
+   "district": "FUENCARRAL-EL PARDO",
+   "trees": 59739,
+   "chronic": 163,
+   "per_1000": 2.73
+  },
+  {
+   "district": "HORTALEZA",
+   "trees": 58144,
+   "chronic": 172,
+   "per_1000": 2.96
+  },
+  {
+   "district": "LATINA",
+   "trees": 36819,
+   "chronic": 203,
+   "per_1000": 5.51
+  },
+  {
+   "district": "MONCLOA-ARAVACA",
+   "trees": 35274,
+   "chronic": 126,
+   "per_1000": 3.57
+  },
+  {
+   "district": "MORATALAZ",
+   "trees": 24654,
+   "chronic": 89,
+   "per_1000": 3.61
+  },
+  {
+   "district": "OTROS MUNICIPIOS",
+   "trees": 42,
+   "chronic": 0,
+   "per_1000": 0.0
+  },
+  {
+   "district": "PUENTE DE VALLECAS",
+   "trees": 46132,
+   "chronic": 191,
+   "per_1000": 4.14
+  },
+  {
+   "district": "RETIRO",
+   "trees": 14424,
+   "chronic": 105,
+   "per_1000": 7.28
+  },
+  {
+   "district": "SALAMANCA",
+   "trees": 19559,
+   "chronic": 146,
+   "per_1000": 7.46
+  },
+  {
+   "district": "SAN BLAS-CANILLEJAS",
+   "trees": 44521,
+   "chronic": 157,
+   "per_1000": 3.53
+  },
+  {
+   "district": "TETUAN",
+   "trees": 15257,
+   "chronic": 67,
+   "per_1000": 4.39
+  },
+  {
+   "district": "USERA",
+   "trees": 30775,
+   "chronic": 48,
+   "per_1000": 1.56
+  },
+  {
+   "district": "VICALVARO",
+   "trees": 31683,
+   "chronic": 71,
+   "per_1000": 2.24
+  },
+  {
+   "district": "VILLA DE VALLECAS",
+   "trees": 35799,
+   "chronic": 115,
+   "per_1000": 3.21
+  },
+  {
+   "district": "VILLAVERDE",
+   "trees": 38910,
+   "chronic": 67,
+   "per_1000": 1.72
+  }
+ ]
+}

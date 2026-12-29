@@ -1,0 +1,7 @@
+{"district": "MORATALAZ", "sigma": 0.565, "reports": 0.029, "haz_k": 1.4, "sig_tree": 1.3, "n": 10, "ref": "hybrid_0", "insp_h": 1.5, "insp_eff": 1.0, "chronic_5": [-15.27, 1.24], "chronicbase_5": [6.84, 1.3]}
+{"district": "SALAMANCA", "sigma": 0.738, "reports": 0.03, "haz_k": 1.4, "sig_tree": 1.3, "n": 10, "ref": "hybrid_0", "insp_h": 1.5, "insp_eff": 1.0, "chronic_5": [-14.88, 1.06], "chronicbase_5": [6.05, 0.79]}
+{"district": "MORATALAZ", "sigma": 0.565, "reports": 0.029, "haz_k": 0.8, "sig_tree": 1.3, "n": 5, "ref": "hybrid_0", "insp_h": 1.5, "insp_eff": 1.0, "chronic_5": [-13.04, 0.53]}
+{"district": "MORATALAZ", "sigma": 0.565, "reports": 0.029, "haz_k": 2.0, "sig_tree": 1.3, "n": 5, "ref": "hybrid_0", "insp_h": 1.5, "insp_eff": 1.0, "chronic_5": [-10.87, 1.86]}
+{"district": "MORATALAZ", "sigma": 0.565, "reports": 0.029, "haz_k": 1.4, "sig_tree": 1.0, "n": 5, "ref": "hybrid_0", "insp_h": 1.5, "insp_eff": 1.0, "chronic_5": [-6.75, 1.47]}
+{"district": "MORATALAZ", "sigma": 0.565, "reports": 0.029, "haz_k": 1.4, "sig_tree": 1.5, "n": 5, "ref": "hybrid_0", "insp_h": 1.5, "insp_eff": 1.0, "chronic_5": [-20.31, 0.51]}
+{"district": "HORTALEZA", "sigma": 0.936, "reports": 0.013, "haz_k": 1.4, "sig_tree": 1.3, "n": 5, "ref": "hybrid_0", "insp_h": 1.5, "insp_eff": 1.0, "chronic_5": [-8.14, 1.49], "chronicbase_5": [8.07, 1.62]}
